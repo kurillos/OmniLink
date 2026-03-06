@@ -1,0 +1,13 @@
+# Dépendances
+node_modules/
+__pycache__/
+*.pyc
+
+# Docker & OSINT Provisoire
+.env
+*.json
+!requirements.txt
+
+# Frontend build
+dist/
+.vite/
